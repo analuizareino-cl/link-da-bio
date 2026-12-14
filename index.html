@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ana Reino · Mentora de Prosperidade Feminina</title>
+<meta name="description" content="Consciência primeiro, estratégia depois. Cursos, ferramentas e comunidade da Ana Reino.">
+<meta property="og:title" content="Ana Reino · Mentora de Prosperidade Feminina">
+<meta property="og:description" content="Consciência primeiro, estratégia depois.">
+<meta property="og:image" content="perfil.jpg">
+<link rel="icon" href="perfil.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{--bordo:#5e0104;--bordo2:#350102;--marrom:#2e1601;--marromM:#572802;--creme:#efe6d4;--cremeC:#f7f1e6;--o1:#c19440;--o2:#ddbc66;--o3:#fbe993;
+--ouro:linear-gradient(100deg,#c19440,#ddbc66 28%,#fbe993 50%,#ddbc66 72%,#c19440)}
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;font-family:Raleway,sans-serif;color:var(--creme);
+background:radial-gradient(100% 45% at 50% 0%,#7d0409 0%,var(--bordo) 50%,var(--bordo2) 100%) fixed;display:flex;justify-content:center;padding:38px 18px 44px}
+.wrap{width:100%;max-width:420px;text-align:center}
+.foto{width:124px;height:124px;margin:0 auto 18px;border-radius:50%;padding:2px;background:var(--ouro);box-shadow:0 14px 34px #0007}
+.foto img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block;border:3px solid var(--bordo)}
+h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:34px;line-height:1}
+.cargo{margin-top:10px;font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--o2);font-weight:600;padding-left:.32em}
+.lema{margin:10px 0 28px;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:19px;color:#efe6d4d9}
+/* cards */
+.card{display:grid;grid-template-columns:100px 1fr;align-items:center;gap:16px;text-decoration:none;text-align:left;margin-bottom:14px;padding:16px 18px 16px 14px;min-height:140px;border-radius:20px;position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s;box-shadow:0 12px 28px #0005}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 36px #0007}
+.tx b{display:block;font-family:"Cormorant Garamond",serif;font-weight:700;font-size:26px;line-height:1.02}
+.tx span{display:block;margin-top:7px;font-size:12.5px;line-height:1.5}
+.cta{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;padding:6px 12px;border-radius:30px}
+.tag{display:inline-block;margin-bottom:6px;font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;border-radius:20px;padding:3px 9px}
+.md{height:118px;display:grid;place-items:center}
+/* 1 Manifesta: noite marrom, celular com o dashboard */
+.c1{background:radial-gradient(120% 120% at 0% 0%,#4a2306,#1b0b02 70%);border:1px solid var(--o2);color:var(--creme)}
+.c1 b{background:var(--ouro);-webkit-background-clip:text;background-clip:text;color:transparent}
+.c1 span{color:#efe6d4d0}
+.c1 .tag{background:var(--ouro);color:var(--marrom)}
+.c1 .cta{background:var(--ouro);color:var(--marrom)}
+.fone{width:62px;height:124px;border-radius:14px;background:#111;padding:4px;box-shadow:0 10px 22px #000c,0 0 0 1px #ffffff22;transform:rotate(-6deg)}
+.fone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:10px;display:block}
+/* 2 90 Dias: dourado, página do guia */
+.c2{background:linear-gradient(135deg,#e9cf86,#d6b05a 55%,#c19440);color:var(--marrom)}
+.c2 span{color:#2e1601d9}
+.c2 .cta{background:var(--marrom);color:var(--o3)}
+.pag{width:84px;height:112px;background:#fbf7ef;border-radius:2px;padding:8px 7px;text-align:left;transform:rotate(5deg);box-shadow:-2px 10px 20px #2e160166;position:relative;font-family:Raleway,sans-serif;color:#5e0104}
+.pag:before{content:"";position:absolute;inset:0;transform:rotate(-7deg) translate(-4px,2px);background:#f1e8d6;z-index:-1;border-radius:2px;box-shadow:0 6px 14px #2e160144}
+.pag .d{font-size:4.6px;letter-spacing:.2em;font-weight:700;color:#c19440}
+.pag .t{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:8.2px;line-height:1.05;margin:3px 0 5px}
+.pag .h{font-size:4.2px;letter-spacing:.2em;font-weight:700;margin-top:4px}
+.pag i{display:block;height:1.6px;background:#5e010422;margin-top:3px;border-radius:2px}
+.pag .mm{margin-top:6px;background:#5e0104;color:#fbe993;font-size:4.4px;letter-spacing:.2em;font-weight:700;padding:3px 4px;border-radius:2px}
+/* 3 Edição: creme, celular do app */
+.c3{background:var(--cremeC);color:var(--bordo)}
+.c3 span{color:#3a1a05d0}
+.c3 .cta{background:var(--bordo);color:var(--o3)}
+.c3 .md img{height:126px;width:auto;filter:drop-shadow(0 10px 14px #2e160155);transform:rotate(6deg)}
+/* 4 Comunidade: marrom médio, foto do evento em arco */
+.c4{background:linear-gradient(135deg,#6b3207,#572802 55%,#3d1c02);border:1px solid #ddbc6655;color:var(--creme)}
+.c4 b{color:var(--creme)}
+.c4 b em{font-style:italic;font-weight:600;color:var(--o3)}
+.c4 span{color:#efe6d4dd}
+.c4 .cta{background:var(--creme);color:var(--marromM)}
+/* 5 Consultoria: contorno, foto em arco */
+.c5{background:#00000026;border:1px solid #ddbc6699;color:var(--creme);box-shadow:none}
+.c5 b{color:var(--creme);font-style:italic;font-weight:600}
+.c5 span{color:#efe6d4cc}
+.c5 .cta{border:1px solid var(--o2);color:var(--o2)}
+.arco{width:82px;height:110px;border-radius:41px 41px 8px 8px;padding:1.5px;background:var(--ouro)}
+.arco img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;border-radius:40px 40px 7px 7px;display:block}
+.redes{display:flex;justify-content:center;gap:14px;margin-top:26px}
+.redes a{width:40px;height:40px;border-radius:50%;border:1px solid #ddbc6670;display:grid;place-items:center;color:var(--o2)}
+.redes svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.rod{margin-top:16px;font-size:11px;letter-spacing:.4em;text-transform:uppercase;color:var(--o2);padding-left:.4em}
+</style></head><body><main class="wrap">
+
+<div class="foto"><img src="perfil.jpg" alt="Ana Reino"></div>
+<h1>Ana Reino</h1>
+<div class="cargo">Mentora de Prosperidade Feminina</div>
+<div class="lema">Consciência primeiro, estratégia depois.</div>
+
+
+
+<a class="card c1" href="https://payfast.greenn.com.br/211344?ch_id=146219&b_id_1=210974&b_offer_1=OATIso&ob=NoRFlWeKSLVK" data-evento="manifesta">
+ <div class="md"><div class="fone"><img src="m-dash.jpg" alt="Dashboard do Manifesta 2027 no celular"></div></div>
+ <div class="tx"><div class="tag">Novo</div><b>Manifesta 2027</b><span>Acesse a minha ferramenta de manifestação dos sonhos e materialize tudo o que você deseja em 2027.</span><div class="cta">Quero acessar →</div></div></a>
+
+<a class="card c2" href="https://payfast.greenn.com.br/210974/offer/xC5YoN?ch_id=146177&b_id_1=204988&b_offer_1=OYXwyX&b_id_2=210983&b_offer_2=0L5bZz&b_id_3=210978&b_offer_3=6ohZ2m&b_id_4=210980&b_offer_4=Sf0pMg&ob=FwQJfBI4mZ65" data-evento="90dias">
+ <div class="md"><div class="pag"><div class="d">DIA 01 · 1/90</div><div class="t">A vida que você está pronta para receber</div><div class="h">O CÓDIGO</div><i></i><i></i><i style="width:70%"></i><div class="h">O ESPELHO</div><i></i><i style="width:80%"></i><div class="mm">MONEY MOVE</div></div></div>
+ <div class="tx"><b>90 Dias Mais Rica</b><span>15 minutos de práticas espirituais por dia para elevar a sua frequência e atrair mais dinheiro.</span><div class="cta">Começar hoje →</div></div></a>
+
+<a class="card c3" href="https://edicao.consciencialucrativa.com/?presentes=1" data-evento="edicao">
+ <div class="md"><img src="m-edicao.png" alt="Celular com o editor de vídeo"></div>
+ <div class="tx"><b>Edição de Vídeo com IA</b><span>Baixe o arquivo que transforma o Claude no seu editor de vídeos profissional em minutos.</span><div class="cta">Quero o arquivo →</div></div></a>
+
+<a class="card c4" href="https://chat.whatsapp.com/ERXTI5I8s8RJZReknieIJx" data-evento="comunidade">
+ <div class="md"><div class="arco"><img src="m-alunas.jpg" alt="Ana Reino com alunas num encontro"></div></div>
+ <div class="tx"><b>Comunidade <em>Consciência Lucrativa</em></b><span>O ambiente para mulheres que buscam faturar mais e vender high ticket sem virar um personagem.</span><div class="cta">Entrar na lista VIP →</div></div></a>
+
+<a class="card c5" href="https://wa.me/5538991817413?text=Oi%20Ana%2C%20quero%20saber%20da%20consultoria" data-evento="consultoria">
+ <div class="md"><div class="arco"><img src="m-consultoria.jpg" alt="Ana Reino"></div></div>
+ <div class="tx"><b>Consultoria</b><span>Tenha o meu olhar individualizado e um plano de ação personalizado para alavancar as suas vendas.</span><div class="cta">Falar comigo →</div></div></a>
+
+<div class="redes">
+ <a href="https://wa.me/5538991817413" data-evento="whatsapp" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M4 20l1.2-3.6A8 8 0 1 1 8 19z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.3-1.7-.9-.9.8c-1-.4-1.9-1.3-2.3-2.3l.8-.9-.9-1.7z"/></svg></a>
+ <a href="https://instagram.com/aanareino" data-evento="instagram" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".8"/></svg></a>
+</div>
+<div class="rod">@aanareino</div>
+</main>
+<script>
+document.querySelectorAll('[data-evento]').forEach(function(a){a.addEventListener('click',function(){try{(window.dataLayer=window.dataLayer||[]).push({event:'clique_bio',botao:a.dataset.evento})}catch(e){}})});
+</script>
+</body></html>
