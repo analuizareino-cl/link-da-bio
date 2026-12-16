@@ -105,6 +105,8 @@ h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:34px;line-he
 <div class="rod">@aanareino</div>
 </main>
 <script>
+/* Origem da venda: repassa utm_* do endereço da página para os checkouts da Greenn (aparece em Metas Adicionais) */
+(function(){try{var p=new URLSearchParams(location.search),u={};p.forEach(function(v,k){if(/^utm_/.test(k))u[k]=v});if(!u.utm_medium)u.utm_medium='link-da-bio';document.querySelectorAll('a[href*="payfast.greenn.com.br"]').forEach(function(a){var x=new URL(a.href);Object.keys(u).forEach(function(k){x.searchParams.set(k,u[k])});a.href=x.toString()})}catch(e){}})();
 document.querySelectorAll('[data-evento]').forEach(function(a){a.addEventListener('click',function(){try{(window.dataLayer=window.dataLayer||[]).push({event:'clique_bio',botao:a.dataset.evento})}catch(e){}})});
 </script>
 </body></html>
