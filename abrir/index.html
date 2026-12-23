@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Abrir conversa</title>
+<style>body{font-family:Raleway,Arial,sans-serif;background:#750105;color:#e8decb;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center;margin:0;padding:24px}a{color:#e8decb;font-weight:700}p{font-size:20px;line-height:1.4}</style></head>
+<body><div><p id="m">Abrindo a conversa no Claude…</p><p><a id="l" href="#">Toque aqui se não abrir</a></p><p style="font-size:15px">Funciona no Mac com o Claude instalado.</p></div>
+<script>
+var s=new URLSearchParams(location.search).get('s')||'';
+if(/^local_[0-9a-f-]{20,60}$/.test(s)){var u='claude://claude.ai/epitaxy/'+s;document.getElementById('l').href=u;location.href=u}
+else{document.getElementById('m').textContent='Link inválido.';document.getElementById('l').style.display='none'}
+</script></body></html>
